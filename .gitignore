@@ -1,0 +1,41 @@
+## --- Visual Studio / .NET ---
+.vs/
+.vscode/
+*.user
+*.suo
+*.cache
+*.db
+*.log
+
+# Build results
+bin/
+obj/
+
+# Otros temporales
+*.tmp
+*.temp
+*.bak
+
+# ASP.NET
+appsettings.Development.json
+
+# IIS Express
+.applicationhost.config
+
+# SQLite
+*.sqlite
+
+# Índices de Copilot / Visual Studio
+**/CopilotIndices/
+*.vsidx
+*.v2
+*.wsuo
+*.futdcache*
+*.dtbcache*
+
+# Archivos de evaluación de proyectos
+ProjectEvaluation/
+
+# Archivos del folder .vs
+.vs/
+
