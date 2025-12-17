@@ -26,7 +26,5 @@ namespace Medicines.Domain.Entities
         public int? updated_by { get; set; }
         // ----------------------------------
 
-        // RELACIÓN: Lista de referencias a los lotes
-        public List<MedicineLotLink> LinkedLots { get; set; } = new();
     }
 }
